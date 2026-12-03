@@ -1,0 +1,69 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Animal {
+  id        Int             @id @default(autoincrement())
+  name      String
+  species   String
+  breed     String?
+  sex       String?
+  birthDate DateTime?
+  color     String?
+  microchip String?
+  vet       String?
+  notes     String?
+  photo     String?
+  createdAt DateTime        @default(now())
+  cares     Care[]
+  records   MedicalRecord[]
+  weights   Weight[]
+  foods     Food[]
+}
+
+model Care {
+  id         Int      @id @default(autoincrement())
+  animalId   Int
+  animal     Animal   @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  type       String
+  title      String
+  date       DateTime
+  done       Boolean  @default(false)
+  repeatDays Int?
+  notes      String?
+}
+
+model MedicalRecord {
+  id          Int      @id @default(autoincrement())
+  animalId    Int
+  animal      Animal   @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  date        DateTime
+  title       String
+  description String?
+  vet         String?
+  photo       String?
+}
+
+model Weight {
+  id       Int      @id @default(autoincrement())
+  animalId Int
+  animal   Animal   @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  date     DateTime
+  kg       Float
+}
+
+model Food {
+  id       Int     @id @default(autoincrement())
+  animalId Int
+  animal   Animal  @relation(fields: [animalId], references: [id], onDelete: Cascade)
+  name     String
+  brand    String?
+  quantity String?
+  meals    Int?
+  notes    String?
+}

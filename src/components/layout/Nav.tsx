@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CalendarIcon, SpeciesIcon } from "@/lib/icons";
+import { CalendarIcon, SpeciesIcon } from "@/components/ui/Icons";
 
 // Menu : Tableau de bord, puis la section Animaux.
 export default function NavLinks() {

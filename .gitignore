@@ -4,3 +4,8 @@ node_modules
 data/uploads
 prisma/*.db
 prisma/*.db-journal
+*.tsbuildinfo
+next-env.d.ts
+src/generated/
+data/
+*.db

@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/db";
-import * as A from "@/lib/actions";
-import AnimalForm from "@/components/AnimalForm";
-import Picker from "@/components/Picker";
-import { CareIcon, SexIcon, SpeciesIcon, UiIcon } from "@/lib/icons";
+import * as A from "@/lib/actions/animals";
+import AnimalForm from "@/components/animals/AnimalForm";
+import Picker from "@/components/ui/Picker";
+import { CareIcon, SexIcon, SpeciesIcon, UiIcon } from "@/components/ui/Icons";
 import { CARE_TYPES, age, fmt, img, iso, isImage, isLate, typeClass } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";

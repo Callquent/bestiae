@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import NavLinks from "@/components/NavLinks";
-import "./globals.css";
+import NavLinks from "@/components/layout/Nav";
+import "@/styles/globals.css";
 
 export const metadata: Metadata = { title: "Carnet de santé des animaux" };
 

@@ -1,4 +1,4 @@
-import Picker from "./Picker";
+import Picker from "@/components/ui/Picker";
 import { SPECIES, iso } from "@/lib/utils";
 
 type Defaults = {

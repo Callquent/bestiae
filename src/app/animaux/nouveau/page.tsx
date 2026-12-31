@@ -1,5 +1,5 @@
-import AnimalForm from "@/components/AnimalForm";
-import { createAnimal } from "@/lib/actions";
+import AnimalForm from "@/components/animals/AnimalForm";
+import { createAnimal } from "@/lib/actions/animals";
 
 export default function Nouveau() {
   return (

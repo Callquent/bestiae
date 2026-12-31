@@ -1,4 +1,4 @@
-import { CareIcon, SpeciesIcon } from "@/lib/icons";
+import { CareIcon, SpeciesIcon } from "./Icons";
 import { typeClass } from "@/lib/utils";
 
 // Choix par pictogrammes (boutons radio) : fonctionne sans JavaScript.

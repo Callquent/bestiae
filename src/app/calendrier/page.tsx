@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { prisma } from "@/lib/db";
-import { CareIcon } from "@/lib/icons";
+import { CareIcon } from "@/components/ui/Icons";
 import { typeClass } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";

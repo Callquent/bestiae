@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/db";
-import { toggleCare } from "@/lib/actions";
-import { CareIcon, SpeciesIcon } from "@/lib/icons";
+import { toggleCare } from "@/lib/actions/animals";
+import { CareIcon, SpeciesIcon } from "@/components/ui/Icons";
 import { age, fmt, img, isLate, typeClass } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";

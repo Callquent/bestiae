@@ -10,7 +10,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fr">
       <body>
         <header className="top">
-          <Link href="/" className="brand">Carnet de santé</Link>
+          <Link href="/" className="brand"><img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={30} height={30} style={{ verticalAlign: "middle", marginRight: 10 }} />Carnet de santé</Link>
           <NavLinks />
         </header>
         <main>{children}</main>

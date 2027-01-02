@@ -1,7 +1,7 @@
 :root {
-  --ink: #1d2f33; --muted: #5d7276; --bg: #f2f6f5; --card: #fff; --line: #d6e1df;
-  --teal: #1f7a78; --teal-d: #165c5a; --red: #b83a2b;
-  --vaccin: #1f7a78; --vermifuge: #7a5ab8; --antiparasitaire: #c27a1a; --rendezvousveto: #2f6fb0; --toilettage: #b8527a; --autre: #6b7b7e;
+  --ink: #443a30; --muted: #897f75; --bg: #f2f6f5; --card: #fff; --line: #dfdbd8;
+  --teal: #9a6a44; --teal-d: #744f32; --red: #b83a2b;
+  --vaccin: #9a6a44; --vermifuge: #7a5ab8; --antiparasitaire: #c27a1a; --rendezvousveto: #2f6fb0; --toilettage: #b8527a; --autre: #8b857e;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -14,12 +14,12 @@ a { color: var(--teal-d); }
 .mainnav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .mainnav .dash, .step { white-space: nowrap; }
 .mainnav .dash { display: flex; gap: 8px; align-items: center; padding: 7px 10px; border-radius: 8px; color: var(--ink); font-weight: 600; }
-.mainnav .dash:hover, .mainnav .dash.on { background: #e4efed; }
+.mainnav .dash:hover, .mainnav .dash.on { background: #ede9e6; }
 .mainnav .sep { width: 1px; height: 24px; background: var(--line); }
-.steps { display: flex; align-items: center; gap: 6px; padding: 4px; border-radius: 12px; background: #e9f2f0; }
+.steps { display: flex; align-items: center; gap: 6px; padding: 4px; border-radius: 12px; background: #f0edeb; }
 .step { display: flex; gap: 7px; align-items: center; padding: 6px 14px 6px 10px; border-radius: 8px; color: var(--ink); font-weight: 600; }
-.step:hover { background: #d6e7e4; }
-.step .num { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #c4d9d6; font-size: .75rem; }
+.step:hover { background: #e4ddd9; }
+.step .num { flex: none; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #d5cdc8; font-size: .75rem; }
 .step.on, .step.on:hover { background: var(--teal-d); color: #fff; } .step.on .num { background: #fff; color: var(--teal-d); }
 .arrow { display: grid; color: var(--muted); }
 .filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
@@ -91,7 +91,7 @@ h1 .sp { color: var(--teal); vertical-align: -4px; margin-right: 6px; }
 /* Fiche animal : boutons à pictogramme, panneaux, informations */
 .head .grow { flex: 1; min-width: 0; }
 .iconbtn { display: inline-flex; gap: 6px; align-items: center; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--teal-d); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; white-space: nowrap; }
-.iconbtn:hover { border-color: var(--teal); background: #eef6f5; }
+.iconbtn:hover { border-color: var(--teal); background: #f5f2ef; }
 .iconbtn.on { background: var(--teal-d); border-color: var(--teal-d); color: #fff; }
 .iconbtn.danger { color: var(--red); border-color: #e6c3be; } .iconbtn.danger:hover { background: #fbeeec; border-color: var(--red); }
 .iconlink { display: grid; place-items: center; padding: 6px; border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer; }
